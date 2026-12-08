@@ -676,11 +676,10 @@ to: string,
 
 export async function GET(req: NextRequest) {
 
-  // Proteção independente do proxy.ts.
-
+  // Proteção independente do middleware.
   // Sem sessão válida, nenhuma consulta ao GA4 é executada.
 
-  if (!isAuthenticated(req)) {
+  if (!(await isAuthenticated(req))) {
 
     return NextResponse.json(
 
