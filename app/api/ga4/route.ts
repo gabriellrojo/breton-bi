@@ -348,9 +348,9 @@ type DownloadRecord = {
 };
 
 const catalogHosts: Record<Store, string[]> = {
-  br: ["https://www.breton.co", "https://secure.breton.com.br"],
-  en: ["https://en.breton.co", "https://secure.en.breton.co"],
-  es: ["https://es.breton.co", "https://secure.es.breton.co"],
+  br: ["https://newbreton.vtexcommercestable.com.br"],
+  en: ["https://newbretonen.vtexcommercestable.com.br"],
+  es: ["https://newbretones.vtexcommercestable.com.br"],
 };
 
 // Cache de catálogo em memória por instância; resultados positivos duram uma hora.
